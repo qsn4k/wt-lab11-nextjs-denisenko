@@ -1,0 +1,17 @@
+### Проверка базы ЛР7
+GET http://localhost:3000/api/db-test
+
+### Список игроков
+GET http://localhost:3000/api/players
+
+### Поиск по никнейму, игре или команде
+GET http://localhost:3000/api/players?search=Cyber
+
+### Фильтр по игре
+GET http://localhost:3000/api/players?game=Dota%202
+
+### Получить игрока по ID
+GET http://localhost:3000/api/players/1
+
+### Совместимый адрес из методички WT-11
+GET http://localhost:3000/api/products
